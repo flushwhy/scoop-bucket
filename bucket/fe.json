@@ -1,0 +1,20 @@
+{
+  "version": "0.10.0",
+  "description": "Fe is a local CLI that connects projects to their existing tools.",
+  "homepage": "https://github.com/flushwhy/fe",
+  "license": {
+    "identifier": "GPL-3.0",
+    "url": "https://github.com/flushwhy/fe/blob/master/LICENSE"
+  },
+  "url": "https://github.com/flushwhy/fe/releases/download/v0.10.0/fe-windows-amd64.zip",
+  "hash": "358f4035bdd5ac4963a287c84e0bcbc278eb13a65638b8c490c55b4d9d622926",
+  "bin": "fe.exe",
+  "checkver": {
+    "url": "https://api.github.com/repos/flushwhy/fe/releases/latest",
+    "jsonpath": "$.tag_name",
+    "regex": "(?:fe-)?v([0-9]+\\.[0-9]+\\.[0-9]+)"
+  },
+  "autoupdate": {
+    "url": "https://github.com/flushwhy/fe/releases/download/v$version/fe-windows-amd64.zip"
+  }
+}
